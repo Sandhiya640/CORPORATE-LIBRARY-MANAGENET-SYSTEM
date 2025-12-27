@@ -1,0 +1,225 @@
+2025-12-27T07:44:30.565Z  INFO 3187 --- [main] c.e.springapp.SpringappApplicationTests  : Starting SpringappApplicationTests using Java 17.0.17 with PID 3187 (started by coder in /home/coder/project/workspace/springapp)
+2025-12-27T07:44:30.566Z  INFO 3187 --- [main] c.e.springapp.SpringappApplicationTests  : No active profile set, falling back to 1 default profile: "default"
+2025-12-27T07:44:31.003Z  INFO 3187 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-27T07:44:31.047Z  INFO 3187 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 39 ms. Found 5 JPA repository interfaces.
+2025-12-27T07:44:31.443Z  INFO 3187 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-27T07:44:31.471Z  INFO 3187 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.1.6.Final
+2025-12-27T07:44:31.570Z  WARN 3187 --- [main] org.hibernate.orm.deprecation            : HHH90000021: Encountered deprecated setting [javax.persistence.sharedCache.mode], use [jakarta.persistence.sharedCache.mode] instead
+2025-12-27T07:44:31.647Z  INFO 3187 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-27T07:44:31.807Z  INFO 3187 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7cc1f72c
+2025-12-27T07:44:31.808Z  INFO 3187 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-27T07:44:31.819Z  INFO 3187 --- [main] SQL dialect                              : HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2025-12-27T07:44:31.819Z  WARN 3187 --- [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-12-27T07:44:32.522Z  INFO 3187 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-12-27T07:44:32.529Z  INFO 3187 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-27T07:44:33.112Z  WARN 3187 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-27T07:44:33.474Z  INFO 3187 --- [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-12-27T07:44:33.474Z  INFO 3187 --- [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-12-27T07:44:33.475Z  INFO 3187 --- [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2025-12-27T07:44:33.490Z  INFO 3187 --- [main] c.e.springapp.SpringappApplicationTests  : Started SpringappApplicationTests in 3.155 seconds (process running for 3.841)
+2025-12-27T07:44:33.791Z  WARN 3187 --- [main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.http.converter.HttpMessageNotReadableException: Required request body is missing: public org.springframework.http.ResponseEntity<com.examly.springapp.model.BookCategory> com.examly.springapp.controller.BookCategoryController.saveCategory(com.examly.springapp.model.BookCategory)]
+2025-12-27T07:44:33.803Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:44:33.892Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:44:33.908Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:44:33.916Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:44:33.966Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:44:33.986Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:44:34.017Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:44:34.024Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:44:34.030Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:44:34.033Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:44:34.038Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:44:34.171Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:44:34.176Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:44:34.182Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:44:34.203Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:44:34.208Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:44:34.213Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:44:34.215Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:44:34.221Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:44:34.223Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:44:34.227Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:44:34.230Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:44:34.233Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:44:34.235Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:44:34.242Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:44:34.248Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:44:34.254Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:44:34.261Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:44:34.268Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:44:34.272Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:44:34.278Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:44:34.289Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:44:34.296Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:44:34.300Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:44:34.306Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:44:34.310Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:44:34.315Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:44:34.318Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:44:34.324Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:44:34.330Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:44:34.339Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:44:34.348Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:44:34.354Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:44:34.358Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:44:34.363Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:44:34.365Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:44:34.379Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:44:34.381Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:44:34.386Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:44:34.389Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:44:34.394Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:44:34.395Z  INFO 3187 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:44:34.433Z  INFO 3187 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-27T07:44:34.435Z  INFO 3187 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-12-27T07:44:34.440Z  INFO 3187 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-12-27T07:48:44.888Z  INFO 5220 --- [main] c.e.springapp.SpringappApplicationTests  : Starting SpringappApplicationTests using Java 17.0.17 with PID 5220 (started by coder in /home/coder/project/workspace/springapp)
+2025-12-27T07:48:44.889Z  INFO 5220 --- [main] c.e.springapp.SpringappApplicationTests  : No active profile set, falling back to 1 default profile: "default"
+2025-12-27T07:48:45.310Z  INFO 5220 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-27T07:48:45.354Z  INFO 5220 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 39 ms. Found 5 JPA repository interfaces.
+2025-12-27T07:48:45.708Z  INFO 5220 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-27T07:48:45.741Z  INFO 5220 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.1.6.Final
+2025-12-27T07:48:45.842Z  WARN 5220 --- [main] org.hibernate.orm.deprecation            : HHH90000021: Encountered deprecated setting [javax.persistence.sharedCache.mode], use [jakarta.persistence.sharedCache.mode] instead
+2025-12-27T07:48:45.917Z  INFO 5220 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-27T07:48:46.032Z  INFO 5220 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2154652c
+2025-12-27T07:48:46.034Z  INFO 5220 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-27T07:48:46.045Z  INFO 5220 --- [main] SQL dialect                              : HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2025-12-27T07:48:46.045Z  WARN 5220 --- [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-12-27T07:48:46.671Z  INFO 5220 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-12-27T07:48:46.677Z  INFO 5220 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-27T07:48:47.306Z  WARN 5220 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-27T07:48:47.652Z  INFO 5220 --- [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-12-27T07:48:47.652Z  INFO 5220 --- [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-12-27T07:48:47.653Z  INFO 5220 --- [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2025-12-27T07:48:47.666Z  INFO 5220 --- [main] c.e.springapp.SpringappApplicationTests  : Started SpringappApplicationTests in 3.034 seconds (process running for 3.874)
+2025-12-27T07:48:47.923Z  WARN 5220 --- [main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.http.converter.HttpMessageNotReadableException: Required request body is missing: public org.springframework.http.ResponseEntity<com.examly.springapp.model.BookCategory> com.examly.springapp.controller.BookCategoryController.saveCategory(com.examly.springapp.model.BookCategory)]
+2025-12-27T07:48:47.933Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:48:48.002Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:48:48.024Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:48:48.032Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:48:48.080Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:48:48.100Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:48:48.130Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:48:48.136Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:48:48.142Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:48:48.145Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:48:48.150Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:48:48.280Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:48:48.286Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:48:48.291Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:48:48.302Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:48:48.306Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:48:48.310Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:48:48.312Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:48:48.318Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:48:48.320Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:48:48.323Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:48:48.326Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:48:48.329Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:48:48.331Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:48:48.336Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:48:48.341Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:48:48.346Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:48:48.351Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:48:48.356Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:48:48.358Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:48:48.363Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:48:48.371Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:48:48.376Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:48:48.379Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:48:48.390Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:48:48.393Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:48:48.397Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:48:48.399Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:48:48.402Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:48:48.407Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:48:48.413Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:48:48.421Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:48:48.426Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:48:48.429Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:48:48.433Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:48:48.435Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:48:48.448Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:48:48.449Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:48:48.453Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:48:48.456Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:48:48.460Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T07:48:48.461Z  INFO 5220 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T07:48:48.510Z  INFO 5220 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-27T07:48:48.512Z  INFO 5220 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-12-27T07:48:48.517Z  INFO 5220 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-12-27T09:41:13.645Z  INFO 1263 --- [main] c.e.springapp.SpringappApplicationTests  : Starting SpringappApplicationTests using Java 17.0.17 with PID 1263 (started by coder in /home/coder/project/workspace/springapp)
+2025-12-27T09:41:13.672Z  INFO 1263 --- [main] c.e.springapp.SpringappApplicationTests  : No active profile set, falling back to 1 default profile: "default"
+2025-12-27T09:41:14.412Z  INFO 1263 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-27T09:41:14.469Z  INFO 1263 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 52 ms. Found 5 JPA repository interfaces.
+2025-12-27T09:41:14.946Z  INFO 1263 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-27T09:41:14.987Z  INFO 1263 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.1.6.Final
+2025-12-27T09:41:15.136Z  WARN 1263 --- [main] org.hibernate.orm.deprecation            : HHH90000021: Encountered deprecated setting [javax.persistence.sharedCache.mode], use [jakarta.persistence.sharedCache.mode] instead
+2025-12-27T09:41:15.213Z  INFO 1263 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-27T09:41:15.356Z  INFO 1263 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1d8e9d3e
+2025-12-27T09:41:15.358Z  INFO 1263 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-27T09:41:15.369Z  INFO 1263 --- [main] SQL dialect                              : HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2025-12-27T09:41:15.370Z  WARN 1263 --- [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-12-27T09:41:16.111Z  INFO 1263 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-12-27T09:41:16.118Z  INFO 1263 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-27T09:41:16.750Z  WARN 1263 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-27T09:41:17.156Z  INFO 1263 --- [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-12-27T09:41:17.156Z  INFO 1263 --- [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-12-27T09:41:17.157Z  INFO 1263 --- [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2025-12-27T09:41:17.172Z  INFO 1263 --- [main] c.e.springapp.SpringappApplicationTests  : Started SpringappApplicationTests in 3.872 seconds (process running for 4.754)
+2025-12-27T09:41:17.445Z  WARN 1263 --- [main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.http.converter.HttpMessageNotReadableException: Required request body is missing: public org.springframework.http.ResponseEntity<com.examly.springapp.model.BookCategory> com.examly.springapp.controller.BookCategoryController.saveCategory(com.examly.springapp.model.BookCategory)]
+2025-12-27T09:41:17.457Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T09:41:17.529Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T09:41:17.544Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T09:41:17.553Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T09:41:17.615Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T09:41:17.636Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T09:41:17.670Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T09:41:17.677Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T09:41:17.684Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T09:41:17.686Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T09:41:17.692Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T09:41:17.828Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T09:41:17.834Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T09:41:17.840Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T09:41:17.852Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T09:41:17.857Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T09:41:17.862Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T09:41:17.864Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T09:41:17.870Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T09:41:17.872Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T09:41:17.876Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T09:41:17.879Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T09:41:17.883Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T09:41:17.885Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T09:41:17.891Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T09:41:17.895Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T09:41:17.901Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T09:41:17.906Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T09:41:17.911Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T09:41:17.914Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T09:41:17.919Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T09:41:17.928Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T09:41:17.935Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T09:41:17.939Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T09:41:17.946Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T09:41:17.948Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T09:41:17.953Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T09:41:17.956Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T09:41:17.961Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T09:41:17.966Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T09:41:17.975Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T09:41:17.983Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T09:41:17.989Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T09:41:17.993Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T09:41:17.999Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T09:41:18.001Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T09:41:18.020Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T09:41:18.022Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T09:41:18.031Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T09:41:18.034Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T09:41:18.040Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : Before method execution
+2025-12-27T09:41:18.042Z  INFO 1263 --- [main] com.examly.springapp.aop.LoggingAspect   : After method execution
+2025-12-27T09:41:18.078Z  INFO 1263 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-27T09:41:18.080Z  INFO 1263 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-12-27T09:41:18.085Z  INFO 1263 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
